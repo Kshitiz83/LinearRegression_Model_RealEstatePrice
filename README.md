@@ -1,2 +1,0 @@
-# LinearRegression_Model_RealEstatePrice
-LinearRegression_Model_RealEstatePrice
